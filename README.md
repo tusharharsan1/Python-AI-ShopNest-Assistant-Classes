@@ -7,6 +7,7 @@ An AI assistant for the ShopNest shop, built in 8 classes with FastAPI and Pydan
 | `given/class-1/` | the start for Class 1, with its own [README](given/class-1/README.md). Copy it and type along |
 | `app/` | the service, finished up to the latest class |
 | `demos/one_call.py` | one plain HTTP call to the model, and why it forgets |
+| `demos/same_call.py` | the same two questions with Pydantic AI, in half the lines |
 | `chat.py` | talk to the assistant in the terminal |
 | `tests/` | tests with a pretend model: no key and no internet |
 

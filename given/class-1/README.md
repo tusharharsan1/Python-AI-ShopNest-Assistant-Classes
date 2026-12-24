@@ -6,6 +6,7 @@
 | `app/main.py` | given: the app and the error handler. **You type** `ChatIn` and the `/chat` route |
 | `app/assistant.py` | not here yet. **You make this file in class**, with the agent and later the two rules |
 | `demos/one_call.py` | given: the address, the key header and two messages. **You type** `ask` and the three calls |
+| `demos/same_call.py` | given: the same two questions with Pydantic AI. We only read it and run it |
 | `chat.py` | given: talk to the assistant in the terminal |
 | `saved-answers.md` | real answers of the model and the catalog, for days when something does not run |
 

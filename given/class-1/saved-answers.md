@@ -43,6 +43,13 @@ Request B, 84 tokens in. The second message is the full first answer from Part 4
 
 > The Google Pixel 6a can often be found for around $200 and still delivers nearly the same stellar photo quality as its successor. It offers incredible dynamic range and sharp details that completely destroy the competition at that price point.
 
+## Part 6: the same questions with Pydantic AI
+
+`demos/same_call.py` sends the same two questions. The first one has 23 tokens in again, because the same `contents` go to Google.
+
+- **First question, 23 tokens in, 55 out:** The **Google Pixel 7a** is the best choice for your budget, offering industry-leading camera software and image processing that easily beats the competition. You can frequently find it on sale or renewed for under $300, making it an unbeatable value for photography.
+- **Something cheaper:** The **Google Pixel 6a** can easily be found renewed or on sale for around $200, yet it shares much of the same stellar camera processing as its newer siblings. It delivers exceptional photo quality, natural colors, and impressive low-light performance that punches way above its low price tag.
+
 ## Part 6 and 7: our own /chat
 
 | Message | Without rules | With the two rules |
@@ -56,6 +63,7 @@ Request B, 84 tokens in. The second message is the full first answer from Part 4
 |---|---|
 | What does the Realme C35 cost? | The Realme C35 is priced at $169.99 at ShopNest. Would you like to add it to your cart? |
 | the same question again | At ShopNest, the Realme C35 is priced at $149.99. Let me know if you would like to add it to your cart! |
+| the same question with the record of our catalog | The Realme C35 is priced at $149.99 and we currently have 48 in stock at ShopNest. (We asked three times, and the price was right each time) |
 
 `GET /api/v1/products/search?query=Realme C35` on our catalog, the start of the answer. The prices of our catalog are in dollars:
 
