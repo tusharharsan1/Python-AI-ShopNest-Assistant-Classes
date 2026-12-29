@@ -1,0 +1,6 @@
+pydantic-ai-slim[google]==2.84.0
+fastapi==0.168.4
+httpx==0.29.0
+uvicorn[standard]
+# for the tests
+pytest
