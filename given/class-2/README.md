@@ -26,7 +26,7 @@ mkdir -p assistant && cp -R shopnest-assistant/given/class-2/. assistant/
 This writes over `app/assistant.py` and `app/main.py`. If you want to keep your own rules from Class 1, copy them somewhere else first.
 
 2. **New here?** Then make the environment too: `cd assistant && python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt`. The [README of Class 1](../class-1/README.md) shows how to get the free Gemini key.
-3. **Type the key in the terminal**, as in Class 1:
+3. **Type the key in both terminal windows today.** One window runs the service, and in the other one you run the small programs. Both need these two lines:
 
 ```bash
 read -rs GEMINI_API_KEY && export GEMINI_API_KEY
@@ -50,6 +50,7 @@ export CATALOG_URL=http://localhost:18080
 | You see | What it means |
 |---|---|
 | `ImportError: cannot import name 'finder'` | you have not typed the form and `finder` yet |
+| `Set the GOOGLE_API_KEY environment variable` | this window has no key. Type the two lines of step 3 here too |
 | `No module named 'app'` | start the file with `python -m demos.try_values`, with a dot and without `.py` |
 | `503` "The shop is not answering right now" | the catalog does not run, or it runs on another port |
 | `503` "The assistant is busy" | both models gave an error. The reason is in the window of `uvicorn` |
